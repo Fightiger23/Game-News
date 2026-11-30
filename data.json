@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T23:26:27.390867+00:00",
-  "total": 8320,
-  "new_this_run": 8,
+  "generated_at": "2026-11-30T04:52:09.372927+00:00",
+  "total": 8323,
+  "new_this_run": 3,
   "errors": [],
   "events": [
     {
@@ -114343,6 +114343,48 @@
       "Published_Date": "Sat, 28 Nov 2026 10:35:00 GMT",
       "Category": "Esports",
       "Likely_Sales_Impact": "Low",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-11-30T04:51:56.644036+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "hoyolab",
+      "Tier": "Official",
+      "Reliability": "Confirmed",
+      "Title": "V3.4 Limited-Time Channels",
+      "URL": "https://www.hoyolab.com/article/47607045",
+      "Published_Date": "2026-11-30T04:10:06+00:00",
+      "Category": "Notice",
+      "Likely_Sales_Impact": "Medium",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-11-30T04:51:56.644053+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "hoyolab",
+      "Tier": "Official",
+      "Reliability": "Confirmed",
+      "Title": "Version 3.4 \"The Finality of the Day\" Pre-Download & Update Notice",
+      "URL": "https://www.hoyolab.com/article/47606997",
+      "Published_Date": "2026-11-30T04:05:05+00:00",
+      "Category": "Notice",
+      "Likely_Sales_Impact": "High",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-11-30T04:52:02.518937+00:00",
+      "Game": "Genshin Impact",
+      "Category_ID": "GI",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "C6R1 Noelle LCR 60s DPS test [15 cost] | [Genshin Impact 原神] - YouTube",
+      "URL": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ra1FvOWl3U0ZHZHhTcFVFTWhUeUU5TEotcll5SHA1MGp6R1hzbFZ5azR3aUtJbUZUWGUwWnEzcTUxZw?oc=5",
+      "Published_Date": "Sun, 29 Nov 2026 23:13:47 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
       "Reviewed": "N"
     }
   ]
