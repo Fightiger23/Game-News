@@ -1,8 +1,10 @@
 {
-  "generated_at": "2026-12-16T20:30:59.460471+00:00",
-  "total": 9193,
-  "new_this_run": 38,
-  "errors": [],
+  "generated_at": "2026-12-17T03:45:17.446530+00:00",
+  "total": 9200,
+  "new_this_run": 7,
+  "errors": [
+    "Genshin Impact [rss]: HTTP Error 429: Too Many Requests"
+  ],
   "events": [
     {
       "Pulled_At": "2026-07-06T08:25:23.269189+00:00",
@@ -126565,6 +126567,104 @@
       "Published_Date": "Mon, 14 Dec 2026 17:44:38 GMT",
       "Category": "Esports",
       "Likely_Sales_Impact": "Low",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-17T03:45:11.982966+00:00",
+      "Game": "Honkai: Star Rail",
+      "Category_ID": "HSR",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Tifa is heading to Street Fighter 6 and Honkai: Star Rail - GGRecon",
+      "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUjNGdThDTjhFQ0Z3ekVWUTUxbVVIQXdnQkg1SFd6ZkNVcG4tb2dhQkxucTF2SkJ3b29kcTAwOXBBeDZQVXRIOWptREFpbV9vdWZiMVdIRE1EZ1hRbXpqdC13el9YTFQ3a2FhZjdDS3dJREViSVhtSG1EQmZoY3hEb0ZFTQ?oc=5",
+      "Published_Date": "Sat, 12 Dec 2026 18:08:54 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-17T03:45:13.951793+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Mice & Magic launches, R6 Tactics pre-purchase, Rayman Legends returns, get an Ember and Blade Fortnite outfit, ZZZ’s big update - Epic Games",
+      "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnVyRVlyTDNBLUtDTjRTTjJqMUE0eUtiNlNOVVFnZ1c4U2N6UVlWUVBUcmt2TlBvOVN4aTdsWUtPd0FCaDdlVS1oV3ZCTVZZQlAxbXRvaDFYUjNGWHJEUW03ZW1MM2FWajl1elhmd0F5clR1ZXRUTEpnWXBsTFJ3bHltRHNQMWdtckE3ajZZbW1VSGFfaHJzR0tSNXpGVWlMb2E3YlZBSl9DTW9BMWVraEpEWQ?oc=5",
+      "Published_Date": "Wed, 16 Dec 2026 22:00:02 GMT",
+      "Category": "Update",
+      "Likely_Sales_Impact": "High",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-17T03:45:15.946323+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "GG WP: Happy Holidays from the VALORANT Dev Team! - VALORANT",
+      "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQczJzMWZDS1ZKakJRZWZCcGtJMnFoaDRWWl9zRU51VUg3b2FFZ1AtTXcydXZzOEktZzlBeFBQekhmdENDdHZmODVPNEFYMXhjRXMwOFVua1J0YXhqYjhrcFVOQk9qZm9BWjF4ZWZZYURjOGNhSzlFaEdOZmkxSGgxaHJMdEx4SGpEMVZqUTRXQmNaQQ?oc=5",
+      "Published_Date": "Wed, 16 Dec 2026 16:00:00 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-17T03:45:15.946351+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "VCT Americas 2027 Kickoff: Everything You Need to Know - VALORANT Esports",
+      "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW9Oa0FfdDVZVXBZQXlNMEJvMUgyRFFtbk5mWklVeUdQOTF0TTNCOU9MdUVxY1NKRExRMjhlUTdhc2d2WEl4TVM1c2ZGWDF6amduczlwZzFOdVR3V0MtblhpQXVmdHhUSDhleGVsMl9IYmhtNVVxZUdtV3dWQ2tVN0VFbWV6Mi1HMUhZdFEyYw?oc=5",
+      "Published_Date": "Mon, 14 Dec 2026 23:34:19 GMT",
+      "Category": "Esports",
+      "Likely_Sales_Impact": "Low",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-17T03:45:15.946360+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "SRB VS SAD - VALORANT Esports",
+      "URL": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BUjNhODFDSXNjOXFUM0Z4Zk1jV1BYT0pncTNiMU0tWG1BNFduMmxvTHJZX0tqVWZfZlR0dlhRcnY1R190V2ljQS1kSldZdHgtUDVpdU9TZ2wwWWZEODFBazU2VVJmLS1tUVc2U2kzdUpYZTdrM2VfeGNn?oc=5",
+      "Published_Date": "Fri, 04 Dec 2026 07:04:23 GMT",
+      "Category": "Esports",
+      "Likely_Sales_Impact": "Low",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-17T03:45:15.946385+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Riot promise Act 1 nerfs: \"cough, looking at you, Neon\" - Pley.gg",
+      "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSmRBQTBGU1ZxWlZXdWtsajhhVE1DMnprT0V1TFJLUjBLUGgyZ2dnTnEtQnZ4MDlxa2lJZUJESy1WZ3BIeFpaZlhFTnVnbm82YVYyR1FhSW5jRHpGS3pMZjFabkZsdl94VGhXR0lhM004cFFTMGJsLUVsRjlDbHZIQXRmVUV4NGFid3VCMy0tbw?oc=5",
+      "Published_Date": "Wed, 16 Dec 2026 21:04:03 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-17T03:45:15.946401+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Rumor/Leak",
+      "Title": "VALORANT Leak: Pearl Reportedly Replaces Sunset in V27A1 Competitive - Happy Gamer",
+      "URL": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM05ZUndlbWczaF9LNUtOZFVIVzNGSTc3VE1aVGJqUUYyV3VpYXBXbVpYcjFNQkRCUTlIV1VuZEctVDhLbjR5cFFQN2xac0N0cWlZakMtLUFjdWlBYlI2WGVjY1JqNlBfcWQ5THBkbjVLRWEzVFd1WmRUQjYtLVFjRmJB?oc=5",
+      "Published_Date": "Wed, 16 Dec 2026 20:02:56 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
       "Reviewed": "N"
     }
   ]
