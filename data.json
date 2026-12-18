@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T21:35:22.671838+00:00",
-  "total": 9239,
-  "new_this_run": 6,
+  "generated_at": "2026-12-18T02:58:41.135332+00:00",
+  "total": 9241,
+  "new_this_run": 2,
   "errors": [],
   "events": [
     {
@@ -127207,6 +127207,34 @@
       "Title": "Valorant Night Market or Prime 3.0: where to spend VP - Geektown",
       "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTFyNXlLQnRjaWstR1lFSzNOVWYwVEZSSF9aamhzR0tBWDl5RlJ4WkVxY1ZLUkV1ZHdQdVJfeWRENHVLcVRPdE5KT2RyUVZKYXBvY3dHeTB0eU11M1U0OC0ydURadzZoWnMtTEhrYkgwaVJYZDc3dlhhSW5JdUR2R0RWUDk5TEtnRjA2NnhPd3IyeFc4X082d0hWRnNWNDRWcDZuc2hBYzY0WWNkdnBQN3BoNWF3MlpwTV9JRFFON1JIRlk?oc=5",
       "Published_Date": "Thu, 17 Dec 2026 09:36:29 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-18T02:58:37.717953+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "ZZZ Operation Bagel Guide Spooky Trial, Hound & Extraction - GamsGo",
+      "URL": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55NEo0emNiVE10LVlPb2lwbDF2eTMyWGVGNS04aGdwX1VVaG02VV9PdDlSWUdiNzZnMzQ2Q0lfbEpLVVE3SWI5Q2xHem9rc05qZzFDQ1pXY1R2eXN2Y2ppOGVBMA?oc=5",
+      "Published_Date": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-18T02:58:39.635173+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Team Heretics Announce Trio to Complete Valorant Roster - Insider Gaming",
+      "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0swb05vYkxWenBlOUlxY2t0SlI3aDNEQUU0UnE0ZXFLQ19FQjNMcGVuMVBiOEZVaVJJbmpGdzZEcU5fNnlzb2RRTm5XR1puemJvMTFfaWk3WjdnaVFmQ3lidXNzQ0RxbkhEcEdpMU1QVmpDVXlRUE85SUxZLXVJdXBJd01ZZFZma1JZ?oc=5",
+      "Published_Date": "Thu, 17 Dec 2026 19:26:25 GMT",
       "Category": "Other",
       "Likely_Sales_Impact": "Unknown",
       "Reviewed": "N"
