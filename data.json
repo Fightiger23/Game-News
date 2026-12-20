@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T16:27:30.422875+00:00",
-  "total": 9324,
+  "generated_at": "2026-12-20T20:52:05.023139+00:00",
+  "total": 9327,
   "new_this_run": 3,
   "errors": [],
   "events": [
@@ -128399,6 +128399,48 @@
       "Published_Date": "Sat, 19 Dec 2026 03:31:00 GMT",
       "Category": "Cosmetic",
       "Likely_Sales_Impact": "Medium",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T20:52:01.599668+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Zenless Zone Zero 2.3 - Lucia Story Compilation (All Cutscenes & Moments) - YouTube - Howl.link",
+      "URL": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAzU2NnRVpTc19qdEo4Y05lbnowZXEwOXI3RWt1ZU9xUW5Ba25QYm1hWEpZZm9QYWY5T08w?oc=5",
+      "Published_Date": "Sun, 20 Dec 2026 16:07:22 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T20:52:03.522990+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Uninstall Valorant From Riot Client: 4 Levels, 35 Min - shattered.io",
+      "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXFLYXhZVHQ5TVJ3U0lFdDYxSkVFNXRDOE1VWEVTQ04wOHdMTTRPdGZoNTdqNzJqcklBb3FmdXU4eWgzSVFkQURUY3VMVWZkYUJnM1lsRmhaLU9TdExBeGVIbGFUdkdpMi1nZzE4bmpnNjB2TVBrSHdvdUdLM1hfZGRQM1locnIyMU92SENJOWs?oc=5",
+      "Published_Date": "Sun, 20 Dec 2026 18:41:57 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T20:52:03.523031+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "VCT Teams Earned a Record $96 Million From Digital Goods in 2026 - Players",
+      "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWtkeUp3clFPUmxhYW1ncEQ5c1BCcHN1VVpxaUIwYUY4Qi1yVzZMa0c1U2NxdGlNTURzNmhra05DU2MwVXExMGpIcWlZWDZ6WjI3UnlobXVmX21Bd0h3Wm1BZ0ZZSkRpUGNMTmR5NjI1RzBKcXNNWkF3dm1Dc0pyeEdJS0RKQ1lJVmpLd29DSjRTQ2pLSTN4ckxkUdIBowFBVV95cUxOZm9CcW9uZDdlMmIzdEJaTG9uRUoyUnpNSk5jUVV5V3pNbHoySmpZSWVzbUZObDVQQWVtRm9paFJKWnFsQjZ2RzFiZHdCRG4tQXVIY2ZKT0EyVDltaENHekFFampjWWExT2ppRk1vM2R1M2VWQWV2X3NiTjJnR29uRnZha2p6WDRBRVQxUmdpZ2FJa2I3cmx4OVN4M1BCMWFSa2xz?oc=5",
+      "Published_Date": "Sat, 19 Dec 2026 11:03:59 GMT",
+      "Category": "Esports",
+      "Likely_Sales_Impact": "Low",
       "Reviewed": "N"
     }
   ]
