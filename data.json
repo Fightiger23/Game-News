@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T20:40:02.193336+00:00",
-  "total": 9311,
-  "new_this_run": 7,
+  "generated_at": "2026-12-20T02:39:59.308792+00:00",
+  "total": 9315,
+  "new_this_run": 4,
   "errors": [],
   "events": [
     {
@@ -128217,6 +128217,62 @@
       "Published_Date": "Fri, 11 Dec 2026 08:00:00 GMT",
       "Category": "Esports",
       "Likely_Sales_Impact": "Low",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T02:39:51.886842+00:00",
+      "Game": "Genshin Impact",
+      "Category_ID": "GI",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Genshin Impact - Cryo Traveler VS Matrix of Eternally Transcendent Algorithms (M.E.T.A) - YouTube",
+      "URL": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9OWHhxUmFCWWx4V29ieGVnajlVbENQaUhTUkduMzhyaDRTVmd1SXFVZHZ4T3daWXJQU0RrcHhYSkU1QQ?oc=5",
+      "Published_Date": "Sat, 19 Dec 2026 20:12:36 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T02:39:57.808613+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "GG 2026, See You in 2027 - Riot Games",
+      "URL": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xTmVESVh5Z2kwQVdjQ3paOHVkUEN0WVVtc0gwNHdPYi1rOWV0Z2laTEptcTFtMF8wVmg2UG0zSlJMVk1nZFVYYzluWFBiTnV5RnFUaV9kbFdlMVR6cXZXVg?oc=5",
+      "Published_Date": "Fri, 18 Dec 2026 23:03:41 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T02:39:57.808643+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "M8 VS MIBR - VALORANT Esports",
+      "URL": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HQ3RFNnpQeFA2TjVNNGNZaGhvcHQ5WlVFWUpzZTZncTFSWVJleXJhT1dNYVpuLWZNa1EzekFVZFBtRWZuNy1wUHZvcDJyTjUtUHJoZ2RZTV84UXZUZzVPWkt3?oc=5",
+      "Published_Date": "Sat, 19 Dec 2026 05:12:38 GMT",
+      "Category": "Esports",
+      "Likely_Sales_Impact": "Low",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T02:39:57.808670+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "All VALORANT maps in 2026 (updated) - Mais Esports",
+      "URL": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vbUtldUl6eV94UFFSWW5hS080MHlhdy1UM0R0Y1B1bWc1bG95T0gzemZtSVVwb0oydW1iSXNZMkRuYzNoRHJkQkRGV0FDYVg4MldEd3k0ZmRacjM0VWhTeklOZFJUWkYzSFhXeEFxZVY?oc=5",
+      "Published_Date": "Fri, 11 Dec 2026 21:19:03 GMT",
+      "Category": "Update",
+      "Likely_Sales_Impact": "High",
       "Reviewed": "N"
     }
   ]
