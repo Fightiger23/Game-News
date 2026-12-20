@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T02:39:59.308792+00:00",
-  "total": 9315,
-  "new_this_run": 4,
+  "generated_at": "2026-12-20T11:18:42.717056+00:00",
+  "total": 9321,
+  "new_this_run": 6,
   "errors": [],
   "events": [
     {
@@ -128273,6 +128273,90 @@
       "Published_Date": "Fri, 11 Dec 2026 21:19:03 GMT",
       "Category": "Update",
       "Likely_Sales_Impact": "High",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T11:18:35.294003+00:00",
+      "Game": "Genshin Impact",
+      "Category_ID": "GI",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Genshin Impact - Official 'Anastasya: Dawnbreak' Character Trailer - IGN",
+      "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMF8yRTg3czIyRXNMM0hScHBkWEtHTzNpQWFfX213MThnUTRsbnY5dC1qRE1JWml3TXFyNGRRMDREeWdKUG9LbXk1c3JsTFdwV0pOX192X1hxZTNIeUJwLU03RHY1YXlha19NekwzSWNfLXdwb29MaFB4ZW0tcnFSdUotY1J3VmUzZ1pNVEtDVUVwZw?oc=5",
+      "Published_Date": "Mon, 14 Dec 2026 14:44:52 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T11:18:37.290941+00:00",
+      "Game": "Honkai: Star Rail",
+      "Category_ID": "HSR",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "THE GAME AWARDS 2026: NEW FINAL FANTASY VII REVELATION TRAILER AND COLLABS WITH FORTNITE, HONKAI: STAR RAIL AND STREET FIGHTER 6 REVEALED - Square-Enix LTD",
+      "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1FqMmJDZDM0TE94SlhQWk8zUjdCbnN6MTZOMXlBM3hmSFF1cC1SWXlaemNKY1ZTUVRFcXZEcTdTb0pfWC1NM1FPYkVRSHNCTkpMMldhNElUZGs2WUsta1A3RXBGSXhOQXd6NWxSbV9lZUdHWkJlWjBRT0ljSWVhVmtuXy1YbGMxSVhzbHJtdnZUeExwdm1vZExOWmQ2MjZ6a0FucGJB?oc=5",
+      "Published_Date": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T11:18:39.277977+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Planarcadia \"Beauty\" Accumulation (99/100) Honkai: Star Rail | HoYoLAB - Howl.link",
+      "URL": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZWVhpcU1PQWx0SFBLWEo0UFhRRzBkNGFHTERjZnJrY2F1blRGV3NHMGdYU25VZ2N5RnMw?oc=5",
+      "Published_Date": "Sat, 19 Dec 2026 04:04:53 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T11:18:41.216885+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "WIWI VS FSU - VALORANT Esports",
+      "URL": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JQ3lLaHdyWmktOGJSNTZiTTRhN0Y5aUNrSVZSVE5vdnM4aF8tM3hwZzFqbTU1Vk1wSDFyc05iSFZpMUFjSUtNR0JaRzh2bXBqaHlWZ0lZOU92SG9xTTRJcE9aSi1kVVFTcEJVeU0tSFZGcl94a2dESlhR?oc=5",
+      "Published_Date": "Sat, 19 Dec 2026 21:28:00 GMT",
+      "Category": "Esports",
+      "Likely_Sales_Impact": "Low",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T11:18:41.216929+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Riot bans esports pros from prediction markets on its games - Pley.gg",
+      "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSDFJOTJ1alU2UUNhOFRGVlN1d20zNTlZUklveWZtNkZ0YmxjT3NNZVNFR2cweHZVR2gxUk0tdUhuaURqUjJuazVYQm92OGgzXzlBS0VlUEMxSm1obWhVVTRvUTZKeUk2UXQ1cmNraDBrUEFxMmlLWVpleXZvay11cXJqTENqaVZLSXJTLUtR?oc=5",
+      "Published_Date": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "Category": "Esports",
+      "Likely_Sales_Impact": "Low",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T11:18:41.216942+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "FIFTY FIFTY members reveal extensive VALORANT playtime at Jonggak pop-up store - www.famtimes.co.kr",
+      "URL": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xcWRXZEx2b2lnX0o3M1B2YmpQNUI5S3Y2YjRjYTlxVll0MW9VUmFPWkpBaTBHWVltaFRSaUxHNzdnd2JFSjF5OHlyanY4THFabWsza1NGVENpclVsM0hHNUE2MkhrTmhVZUZLS1lOX21aUQ?oc=5",
+      "Published_Date": "Sun, 20 Dec 2026 02:40:10 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
       "Reviewed": "N"
     }
   ]
