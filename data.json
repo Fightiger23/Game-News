@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T11:18:42.717056+00:00",
-  "total": 9321,
-  "new_this_run": 6,
+  "generated_at": "2026-12-20T16:27:30.422875+00:00",
+  "total": 9324,
+  "new_this_run": 3,
   "errors": [],
   "events": [
     {
@@ -128357,6 +128357,48 @@
       "Published_Date": "Sun, 20 Dec 2026 02:40:10 GMT",
       "Category": "Other",
       "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T16:27:25.198330+00:00",
+      "Game": "Honkai: Star Rail",
+      "Category_ID": "HSR",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Sparxie presenting Stelle and Rin Tohsaka for one minute ❤ [Honkai: Star Rail / 崩壊スターレイル] - YouTube - Howl.link",
+      "URL": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41M2hQOWVLMGh5ejIwVUI0Q3RPZ3gyVDhfeGt5LWV1bmNkMi1vNHVZU1E2Sk5aOUFCM1RZ?oc=5",
+      "Published_Date": "Sun, 20 Dec 2026 05:00:37 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T16:27:28.922658+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Is There An In-game Event For VALORANT Christmas 2026? - Hotspawn",
+      "URL": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1VWZ2a3JCLUZrSVZoUmtxYkhiUUpzNWtIT05xdXY1NXlNMm5ZWkV4VTh6bVRwY2Z5Mnl3dTE0STVDUjFadWtzWHpFTUxxVEJXRmJDVkM5ejNwMGlZazBtd1pFbHZHa0Q2VVFaS1VKaw?oc=5",
+      "Published_Date": "Sun, 20 Dec 2026 11:48:45 GMT",
+      "Category": "Event",
+      "Likely_Sales_Impact": "Medium",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-20T16:27:28.922720+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "VALORANT Give Back Bundle Raises $6.5 Million for Charity, Counter-Strike Tops 2026 Esports Prize Money Rankings, Kiboy Leaves ONIC — News Digest for December 18 - Players",
+      "URL": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNSTcxcHRRWVk3Zm9TVmRDaXgwbnZGektZNG93SkRaNzVuRTRLSFdCZkFEVzVaZWx1NlJaOUJHenBSRDlPMm5tMm1yYzk2c0lqUWRncjFheE95ZnU1RVk2R0pxVDZESVdkSGxlNmVfZXRxWHJPUWpFRnIxTGM3RzdkVWFnQ0QtUW9fN2Y4SjQ5SV8wbElQOUJsMTZSWnJRanRhNEhKM1lmclNGSU9wZm1MeWNKNlAxSzUxa3RqYTZoN011aHo0T3IyUnV6Yk9EQlZWSzRRWG0ydkx2ZUlNWGg2YlpXV2hVb3hUa0o3cFFDZGN6WGVkeDNINlBmLWZES0dVODR5bTdZWDl2SDZmRHVtdkJnYjAtWHPSAZ8CQVVfeXFMUGlKYnljOVlHMzFuSWs3cVFiUzB6NURGNmFid2pZTDAyN3lfSVZwRlpYZUVMZjY1cTduZzdsQVJmTXMzZ0lSZVVRaDZacnpQcHBGTUhET3loNGZ4OWxLOUN4dGFQb095a1JqWWl2eHkyeFAxZFhWczItZWo5Zkoyc1JuUE5zNkpYQktrblVyMFUxZnkyTWVQdFhEdWlsUUVKM25GNnFNMVlMVUtzQ01NekhvMy1wQUhzN1BGNXo1U1o3MnJNcFp2bUxidXZrd1pnT0tCWmV3ckxZYUdvRGNKRlFnRlNZSlVrVzhWbm1wbUQ3c0RaV0dnOUhoUmRUZGR0eUVhd3BOSEJzeW9kMFZkUjVkZGU0ZWM1ZE9yMFIwRDg?oc=5",
+      "Published_Date": "Sat, 19 Dec 2026 03:31:00 GMT",
+      "Category": "Cosmetic",
+      "Likely_Sales_Impact": "Medium",
       "Reviewed": "N"
     }
   ]
