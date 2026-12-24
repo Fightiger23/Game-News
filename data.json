@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T22:22:16.098971+00:00",
-  "total": 9427,
-  "new_this_run": 13,
+  "generated_at": "2026-12-24T03:56:16.431613+00:00",
+  "total": 9429,
+  "new_this_run": 2,
   "errors": [],
   "events": [
     {
@@ -129841,6 +129841,34 @@
       "Published_Date": "Thu, 17 Dec 2026 06:43:00 GMT",
       "Category": "Other",
       "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-24T03:56:14.931430+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Vanguard Can Ban You for Cheats You Never Used in Valorant: Here’s Why - TalkEsport",
+      "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkdHRXQ0cDZGdFdMdjFDeUszQkJMZVBzMHJZWVZNOUltWmFHaS1pbDRQdjMzejd2cVRHQ25jU0twQ0YzZFN2N0tEVGNNdHFiV1JTdnQ4YTFic0VENUpPNWxodDNJdWxqaHFwUVhDcWgxWjJ2SXp2R2gwSFBKY2ZZVWRxWExKdi00bzc3Rg?oc=5",
+      "Published_Date": "Mon, 21 Dec 2026 13:30:39 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-24T03:56:14.931460+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "QT DIG∞ sweep Murash to reach VCT Pacific Kickoff Japan qualifier final - games.gg",
+      "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aM05IRVNxYlFpaXZrZVduTGk4a21nRDFCcFB5VnpJN3BiRXN4ZUljV2J5aWYtUDFpTmxvTzNQY19fWEx5empFYWhPTXZEaDQ0MWNaRXlER20wUV9Xb0VqNmhwVFdMU0paT0xkdGw5cEFiWlVqaWctOHNXSWdBZw?oc=5",
+      "Published_Date": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "Category": "Esports",
+      "Likely_Sales_Impact": "Low",
       "Reviewed": "N"
     }
   ]
