@@ -1,13 +1,8 @@
 {
-  "generated_at": "2026-12-29T22:55:42.996511+00:00",
-  "total": 9612,
-  "new_this_run": 0,
-  "errors": [
-    "Genshin Impact [rss]: HTTP Error 503: Service Unavailable",
-    "Honkai: Star Rail [rss]: HTTP Error 503: Service Unavailable",
-    "Zenless Zone Zero [rss]: HTTP Error 503: Service Unavailable",
-    "Valorant [rss]: HTTP Error 503: Service Unavailable"
-  ],
+  "generated_at": "2026-12-30T03:57:48.810941+00:00",
+  "total": 9618,
+  "new_this_run": 6,
+  "errors": [],
   "events": [
     {
       "Pulled_At": "2026-07-06T08:25:23.269189+00:00",
@@ -132435,6 +132430,90 @@
       "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ta1hESTB1UVg1TWlSb0hyREpXR2x1ZzBYdHhwX05DdVE1cmF0VDhGcWlNVmF0TlQ1UHBCczlQdXFHLXU2d0FyMUlGY0pmOHZSbk9OS1psdVZqTG1xSWdHdDJ6QVQ4dTRxaExPVkdEUG5PdWtKNHp3M3BxRE4zQQ?oc=5",
       "Published_Date": "Mon, 28 Dec 2026 23:46:54 GMT",
       "Category": "Cosmetic",
+      "Likely_Sales_Impact": "Medium",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-30T03:57:41.671082+00:00",
+      "Game": "Genshin Impact",
+      "Category_ID": "GI",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Players Are Receiving Surveys After Genshin Impact Received Backlash For Snezhnaya’s Lukewarm Finale - TheGamer",
+      "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0ZSRkI2X3Z1WUg4VzluQ194cVRmdTc1b2RCVTlSZjdFNndHOEhvMkNOTnFzcDVfeFAzajVaMWprY0NzWFlqZ0JIRjVrMTBjNWt3R040Z0V2TktWVTl0UklwQUk3dkhJZU5ZOUNhYXZVZ3RTcXJKdXUxMjBlN1R1ay10WnJFcy03TllWLUhyYUsyTFR0VXlyTjQ1ejk0bnRGTkpyMG14NWZWNzJrZ19Qei1PY2hFX2x3NTBv?oc=5",
+      "Published_Date": "Tue, 29 Dec 2026 23:11:55 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-30T03:57:43.583848+00:00",
+      "Game": "Honkai: Star Rail",
+      "Category_ID": "HSR",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Honkai Star Rail 2.1 update: Release date, banners, & events - Dexerto",
+      "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd0NTV2ZtUml3V1JDZDBhemRHMkNlVzZVN2luOUVDaWZrdkhiMG1BanJrVTFIYThXaDZMc3oyWjVxOG0zSGN4VlpaRWlYN3JicEtBZUQzZTFkaUo1aFBIcjgwSERmc1paWHo3WGpQRV9CdXU0aEZhNUNTNm1aQlpwRk1zWQ?oc=5",
+      "Published_Date": "Thu, 24 Dec 2026 08:00:00 GMT",
+      "Category": "Banner",
+      "Likely_Sales_Impact": "High",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-30T03:57:45.442112+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Zenless Zone Zero Shares Vietnam Year-End Countdown Art And Drops New Redeem Code - GameFragger.com",
+      "URL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRXZMS0F4SUY3S2hPeHJia0pHanZweHBDQmxia2JPUkRyRU9QekN3VUZ1WkN4bTI4NWRhWlJ0ODF0TkVZVXN4cWVQdnJPNlhsTmNrRk1vOGNENTJYMzlaOEVoNEpFeUczaHdnb1VWNXNSTC1RRzEtY2M4SmRhZ0VCQzgxZTlxUjVTX0liZXhJLVcwOGNuN3Z5a3dwaERZUjJjWGNkWHEyeTRZQWd6eUFaWklickpXM2VvZjFIRXNmZjFoLVVnc01SSDd1NDM4aEIwdG52RHNB?oc=5",
+      "Published_Date": "Tue, 29 Dec 2026 23:00:00 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-30T03:57:45.442143+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "The New York Times. . Take a peek at how artist Angel Yu brought our games to life. - Facebook",
+      "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd0h1ZWRnSzJENnpoTDVDa29ncjZoOHVMQXhpamFMQUtHYloyNnYwVGxYb2FtNHF0dDU4Sm8xUndoQ1VJRkcyaTZZVjdOMHcwUEZpbHZGRmo3d1lhSGhESzdqVXNVTklXb2dPd3ozZHZURXVjTVVJNE4zN196ckUyNA?oc=5",
+      "Published_Date": "Thu, 24 Dec 2026 05:11:05 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-30T03:57:45.442167+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Zenless Zone Zero Premieres Its Old Capital Lore Teaser Dec. 30 - Happy Gamer",
+      "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWg3S0RCN2FvazFqbmt6ZjRsSWtWc3c2U3lwNGRSZ3R2X0tmMnQ5NHpFcmZpSHRsQ1RoWEFQNWZOd2F4RnFmaHUtdzAySGNnbmNybDNhX2UwQ0xRRFlVRV9EWFBsYk9zUHZQTkE0MF91WldqMDRwLTBtS25nTEp1ZUh4UHJFUUJOaDRRNkh3OWE?oc=5",
+      "Published_Date": "Tue, 29 Dec 2026 15:23:03 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2026-12-30T03:57:47.310751+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Esports calendar 2027: All major tournaments, events and dates - Sheep Esports",
+      "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWVdaSnRxQlh3dmJ0M1NSWkdWazI5V2kyX2UyOEpRMzFPdFNHSTZ5bEtzT0hpRXhQN2JBNVZEM0hIUVhMekxtOHJvaEU1bVI4Z1FKTnlkdU54ejV5MWo2aGx4bndoU2lMaERjelZyX2xCRHNqUjlLajBzc3NSTDhmcnp6UXcwUFkxSHVzaHdteEpVc2ZSSXB4bWl1N2VPdzVzSkxpc3VlVQ?oc=5",
+      "Published_Date": "Sat, 26 Dec 2026 09:35:21 GMT",
+      "Category": "Event",
       "Likely_Sales_Impact": "Medium",
       "Reviewed": "N"
     }
