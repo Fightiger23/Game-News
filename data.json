@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T22:54:56.290781+00:00",
-  "total": 9713,
-  "new_this_run": 19,
+  "generated_at": "2027-01-01T04:24:12.114601+00:00",
+  "total": 9719,
+  "new_this_run": 6,
   "errors": [],
   "events": [
     {
@@ -133845,6 +133845,90 @@
       "Published_Date": "Mon, 28 Dec 2026 18:35:05 GMT",
       "Category": "Other",
       "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2027-01-01T04:24:06.789796+00:00",
+      "Game": "Honkai: Star Rail",
+      "Category_ID": "HSR",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "2027's Most Exciting Free RPG Is the Perfect Alternative Between Honkai: Star Rail Updates - Polygon.com",
+      "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmMyN3ozNGFDLXZNYkxqMlptMjFIWDVueUdpajZzTjB3TDNhRDVQOGZ3SEota1IzWWpxLWlnT0thaTNkc09WWnpRZjFaOEtLS0s0cnRQMWoxaGFUa3JrTS1QVXpXVUowc1VmbVZ6UFR1dTV1bDJqakRKRHNsTEV0NmNONA?oc=5",
+      "Published_Date": "Fri, 01 Jan 2027 02:00:00 GMT",
+      "Category": "Update",
+      "Likely_Sales_Impact": "High",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2027-01-01T04:24:08.674563+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Zenless Zone Zero 3.5 Special Program: Everything Revealed - Yahoo Tech",
+      "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb0w4RGRwSkVCek02TlZjY1NrTWVnTDJHcXdQXzFhM0E1UTAyYUtBTDd4VjhKMG9YWTB5a0JRMkhGWWFTdlJvV0xIWFN2VVd5cV9ldWY1RFJTVDdOdHFCblIzdGdHU1MwX0p2YS1PdGd4aFVPb3VETEoteGQycUJ5NQ?oc=5",
+      "Published_Date": "Thu, 31 Dec 2026 15:44:32 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2027-01-01T04:24:08.674604+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Zenless Zone Zero 3.5 launches January 13 with two new agents - YugaTech Gaming",
+      "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG1HQ0NjZXNMdWhKRUdBYm5rSDVLVWxHcHptTEdhWk9LM3dmTzBZQ0stRUhMcS1qVzZ3ZE1YUVI0dkkwamFYSTlKS3M5WUNGWTRlcWhiRUdNaFZYTXBNWkpwOTJMNjNlLUhCN2pvN1AzcV81aUk2Tm1faDVudjVaRnJiTWVJY2twd005cHZpSVo1UUhUbDdOSVN0cE0tZw?oc=5",
+      "Published_Date": "Fri, 01 Jan 2027 01:44:23 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2027-01-01T04:24:08.674616+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Zenless Zone Zero Version 3.5 Sets Debut for January With Two S-Rank Agents - 재경일보",
+      "URL": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1icjE2M2REYUxCcmFMdVN4bHZEbXo0VnVqdnNOdE9zdGVVcGhFWEdFNzNJRENkOGdBYm1wQldkX1JhR0toS1V3bXVWaFROTVNwQlNJZlRpQ25TQ2ExUGV4MWh3?oc=5",
+      "Published_Date": "Fri, 01 Jan 2027 01:30:08 GMT",
+      "Category": "Update",
+      "Likely_Sales_Impact": "High",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2027-01-01T04:24:08.674633+00:00",
+      "Game": "Zenless Zone Zero",
+      "Category_ID": "ZZZ",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Zenless Zone Zero Version 3.5 \"In Our Times\" Launches January 13, 2027 - Enduins",
+      "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMjJ2M1VHNEhyUk55YVFFMTNVdk8zSVRCcDgwQ0xkQmRHWlIyTng3MkhRbHFFcnBERENrc2NMTkVudjlISU5rb2h0LXI5QlZLZzZkSXNpRm8ta29wYmpGUUhWR3diQnRIQTVuR1FGRDNqc083NVBNVW9hMDRqRk1uT1FZNTRSMjlBYWNxekh0d2g0bXVtRklRMzIwZktRWWs?oc=5",
+      "Published_Date": "Fri, 01 Jan 2027 03:25:00 GMT",
+      "Category": "Update",
+      "Likely_Sales_Impact": "High",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2027-01-01T04:24:10.614452+00:00",
+      "Game": "Valorant",
+      "Category_ID": "VAL",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "trent (Trent Cairns): VALORANT Settings, Crosshair and Gear - VPEsports",
+      "URL": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zaXRJZkRHSTRZMHZHWEd4dW41dGJldzlUWGJfZ3daeHNJRUI1eVBGXzI3WjdndGNUSzBldF9XMWI4bC1IV1FNcGZ5M2gxSU5lTWc?oc=5",
+      "Published_Date": "Thu, 31 Dec 2026 07:01:16 GMT",
+      "Category": "Esports",
+      "Likely_Sales_Impact": "Low",
       "Reviewed": "N"
     }
   ]
