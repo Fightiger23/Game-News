@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T22:58:26.306337+00:00",
-  "total": 9756,
-  "new_this_run": 13,
+  "generated_at": "2027-01-02T03:54:44.742697+00:00",
+  "total": 9757,
+  "new_this_run": 1,
   "errors": [],
   "events": [
     {
@@ -134445,6 +134445,20 @@
       "Title": "CS2 vs Valorant Ranks: Full Comparison Table (2027) - Hawk Live",
       "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUFdNQ2diQjNRaENOUklRV2Jsb3RnLVZ0anVPWUxEQXd6dVBlNWVxWTV2cWhkdldpY2lRVmJPZ3BraDMyNGpKb0pBdmduM21hZUI1Q3Yyajl5UGdyMGZIQ3gyVnBnOXVhZUFlbWFvZS1RWnVvbWhIdHZrclVrbkZaTFFZYmZGVnZWdGNzMFJTQQ?oc=5",
       "Published_Date": "Wed, 30 Dec 2026 10:29:39 GMT",
+      "Category": "Other",
+      "Likely_Sales_Impact": "Unknown",
+      "Reviewed": "N"
+    },
+    {
+      "Pulled_At": "2027-01-02T03:54:37.590403+00:00",
+      "Game": "Genshin Impact",
+      "Category_ID": "GI",
+      "Source": "rss",
+      "Tier": "Media",
+      "Reliability": "Reported",
+      "Title": "Monenjoy | Genshin Impact – Danika Cosplay Costume 📦 The first batch is now shipping! It's time for a closer look at every little detail you've been waiting for! Join us for a full unboxing and discover the craftsmanship beh... - NewsBreak: Local News & Alerts",
+      "URL": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQdUZKSTBlUkdsQjRlaFVYbUN3YThnMHlEendGQnAxdXlUOGpTVjluZ2lHZFo0UnF5cF9RT2JkMi10MUVZTVBrY1I2STdiOTBPT1l4WENTN09nM2NfcXkyRkY0a08yc3RqcmRxbTdzcmRYUjRLNm1pLVNXQVdCaGJtVXVkN19ud1VSX3dKWE5oRGpoZlpBbkdVaFBJaXJhc19zVFdmdFc4VHBuWkFsb3loNGFyTmRsYlVDdW9SVHRWX0pkdkFYM1ZDRmdTMENqaTJsZXNuWFFXZ1hKNEdGRHBoMnpWN1VXS1VSMWFldHdCNG83Yi1DTURNZjZTOVY0R0tfb3NxQzlUZDMtZzJGZ3ZTX1R3NVE4M2pGanIzbkIxbUtrVkp3QXhRT2xoT3BrYWtjZkNRNTVrR0wxbWp4cnJoQmJlVnV1R2JFOGhaR182QVZNRVRCTE1LdFlMR1NRN2F1UlNtODN4b3Viazh2dHhLTVNUWHJNWUJKSFRDcGJScGVQdEZOM2FhLS03aHFFQQ?oc=5",
+      "Published_Date": "Wed, 30 Dec 2026 17:11:12 GMT",
       "Category": "Other",
       "Likely_Sales_Impact": "Unknown",
       "Reviewed": "N"
